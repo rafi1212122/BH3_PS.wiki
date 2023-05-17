@@ -5,6 +5,11 @@
 ## Before Running the Server
 1. Run `npm install` in the project directory
 2. Put your extracted [resources](https://anonfiles.com/g7Z4H9q7ze/resources_7z) in the `resources` directory
+```
+├───resources
+│   └───ExcelOutputAsset
+│   └───proto
+```
 ## Running the Server
 1. Run `npm start`
     - Running this will generate `config.json`
