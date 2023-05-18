@@ -4,7 +4,7 @@
 - [MongoDB](https://www.mongodb.com/try/download/community)
 ## Before Running the Server
 1. Run `npm install` in the project directory
-2. Put your extracted [resources](https://anonfiles.com/g7Z4H9q7ze/resources_7z) in the `resources` directory
+2. Put your extracted [resources](https://anonfiles.com/74qfZ2r6zf/resources_7z) in the `resources` directory
 ```
 ├───resources
 │   └───ExcelOutputAsset
