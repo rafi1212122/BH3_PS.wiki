@@ -13,3 +13,13 @@
     * Give all avatars or weapons or stigmata or materials in the game to the max.
     * Examples:
         - `give avatars`
+## API
+### Routes
+* `/gm/sessions` <GET>
+    * List currently active session
+* `/gm/execute` <POST>
+    * Execute commands
+    * Payload
+        * cmd - required <string>
+        * session_id - optional <string>
+        * uid - optional <string>
