@@ -3,6 +3,7 @@
 - [Node.js](https://nodejs.org/en/download)
 - [MongoDB](https://www.mongodb.com/try/download/community)
 ## Before Running the Server
+0. Clone the project (`git clone https://github.com/rafi1212122/BH3_PS.git`) or download as zip.
 1. Run `npm install` in the project directory.
 2. Put your extracted [resources](https://crepe.moe/ek9bdr3S) in the `resources` directory.
 ```
