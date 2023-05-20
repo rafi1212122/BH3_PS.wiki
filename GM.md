@@ -13,6 +13,11 @@
     * Give all avatars or weapons or stigmata or materials in the game to the max.
     * Examples:
         - `give avatars`
+4. `item <add> <materialId> <amount>`.
+    * Add material to player equipment, can also be used to decrement the amount(maybe).
+    * Examples:
+        - `item add 100 -50000`
+        - `item add 100 7000`
 ## API
 ### Routes
 * `/gm/sessions` <GET>
