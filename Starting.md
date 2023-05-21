@@ -1,5 +1,6 @@
 # Starting the Server
 ## Prerequisites
+- Reading comprehension
 - [Node.js](https://nodejs.org/en/download)
 - [MongoDB](https://www.mongodb.com/try/download/community)
 ## Before Running the Server
